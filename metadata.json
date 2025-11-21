@@ -1,0 +1,5 @@
+{
+  "name": "Image generation",
+  "description": "A character consistency tool using Gemini Nano Banana. Upload a reference character and generate consistent variations across different angles with custom backgrounds and props.",
+  "requestFramePermissions": []
+}
